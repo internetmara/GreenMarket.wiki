@@ -19,14 +19,14 @@
 |-------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
 | `user_id`     | integer   | not null, unique, foreign key |
-| `product_id`     | integer   | not null, unique, foreign key |
+| `item_id`     | integer   | not null, unique, foreign key |
 | `purchase_num`     | string   | not null, unique|
 | `quantity`     | integer   | not null |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
 * `user_id` references `users`
-* `product_id` references `products`
+* `item_id` references `products`
 * belongs to `user`
 
 ## `products`
