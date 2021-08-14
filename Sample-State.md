@@ -56,7 +56,7 @@
 	400: {
 	  id: 400,
 	  type: 'user',
-	  tableId: 100
+	  tableId: 100,
 	  rating: 'good',
 	  description: 'Mike bought my burger and was really nice! His furry suit was offputting, tho'
 	  },
