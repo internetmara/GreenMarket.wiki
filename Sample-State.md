@@ -16,7 +16,7 @@
 	}
       }
     }, 
-  } products: {
+  { products: {
       200: {
 	id: 200,
 	category: 'food',
@@ -38,7 +38,7 @@
 	avatar: '',
 	pictures: [],
 	reviews: []
-	}
+        }
     } services: {
 	300: {
 	  id: 300,
