@@ -1,9 +1,9 @@
 ```javascript
 {
-	entities: {
-		users: {
-				100: {
-						id: 100,
+> entities: {
+> > users: {
+> > > 100: {
+> > > > id: 100,
 						username: 'Mike Madsen',
 						address: '100 Main St., San Francisco, CA 94111',
 						email: 'katsRlyfe@meowmeow.hiss',
