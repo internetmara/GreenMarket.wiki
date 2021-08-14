@@ -16,7 +16,7 @@
 	}
       }
     }, 
-  { products: {
+   products: {
       200: {
 	id: 200,
 	category: 'food',
@@ -39,7 +39,8 @@
 	pictures: [],
 	reviews: []
         }
-    } services: {
+    },
+      services: {
 	300: {
 	  id: 300,
 	  category: 'technology',
@@ -52,7 +53,8 @@
 	  pictures: [],
 	  reviews: [401]
          }
-    } reviews: {
+    }, 
+      reviews: {
 	400: {
 	  id: 400,
 	  type: 'user',
