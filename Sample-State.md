@@ -45,7 +45,7 @@
 	  category: 'technology',
 	  subCategory: 'software',
 	  rate: 'various',
-	  rateIncrement: 'hourly'
+	  rateIncrement: 'hourly',
 	  description: 'I will build you a website! $25 an hour',
 	  address: '100 Main St., San Francisco, CA 94111',
 	  avatar: '',
