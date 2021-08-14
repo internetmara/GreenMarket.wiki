@@ -16,7 +16,7 @@
 	}
       }
     }, 
-  { products: {
+  } products: {
       200: {
 	id: 200,
 	category: 'food',
