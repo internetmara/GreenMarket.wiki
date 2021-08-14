@@ -10,7 +10,7 @@ Green Market, is an application that allows users to find products and services 
 * User's Reviews (bonus)
 ## 3. 
 ## 4. Item listings (1 day):
-* Name
+* Name of product or service
 * Price
 * Type
 * Quantity
