@@ -1,7 +1,5 @@
 Green Market, is an application that allows users to find products and services near them.
 
- Production README
-
 ## 1. Hosting on Heroku
 ## 2. User authentication: sign up and log in:
 * Users can sign up, sign in, log out
