@@ -7,7 +7,7 @@
 	username: 'Mike Madsen',
 	address: '100 Main St., San Francisco, CA 94111',
 	email: 'katsRlyfe@meowmeow.hiss',
-	avatar: 'kitty_mike_uwu_rawr.jpg',
+	avatar: 'kitty_mike.jpg',
 	products: [200, 201],
 	services: [300],
 	reviews: [400],
