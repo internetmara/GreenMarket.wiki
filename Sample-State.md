@@ -60,7 +60,7 @@
 	  type: 'user',
 	  tableId: 100,
 	  rating: 'good',
-	  description: 'Mike bought my burger and was really nice! His furry suit was offputting, tho'
+	  description: 'Mike bought my burger and was really nice!'
 	  },
 	401: {
 	  id: 401,
