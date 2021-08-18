@@ -57,15 +57,15 @@
       reviews: {
 	400: {
 	  id: 400,
-	  type: 'user',
-	  tableId: 100,
+	  user: 100,
+	  type: 'buyer',
 	  rating: 'good',
 	  description: 'Mike bought my burger and was really nice!'
 	  },
 	401: {
 	  id: 401,
-	  type: 'service',
-	  tableId: 300,
+          user: 100,
+	  type: 'seller',
 	  rating: 'bad',
 	  description: 'He gave me a computer virus!'
 	}
