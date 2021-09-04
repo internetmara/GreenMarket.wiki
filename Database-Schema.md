@@ -44,4 +44,3 @@
 | `updatedAt`  | datetime  | not null              |
 
 * index on `name`
-* index on `brand`
