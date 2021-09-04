@@ -8,9 +8,9 @@
 | `products`           | array    | |
 | `services`           | array    | |
 | `reviews`           | array    | |
-| `password_digest` | string    | not null                  |
-| `created_at`     | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
+| `passwordDigest` | string    | not null                  |
+| `createdAt`     | datetime  | not null                  |
+| `updatedAt`      | datetime  | not null                  |
 
 * index on `username, unique: true`
 * index on `email, unique: true`
@@ -21,15 +21,15 @@
 | **column name** | **data type** | **details**                   |
 |-------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
-| `user_id`     | integer   | not null, unique, foreign key |
-| `item_id`     | integer   | not null, unique, foreign key |
-| `purchase_num`     | string   | not null, unique|
+| `userId`     | integer   | not null, unique, foreign key |
+| `itemId`     | integer   | not null, unique, foreign key |
+| `purchaseNum`     | string   | not null, unique|
 | `quantity`     | integer   | not null |
-| `created_at`  | datetime  | not null                  |
-| `updated_at`  | datetime  | not null                  |
+| `createdAt`  | datetime  | not null                  |
+| `updatedAt`  | datetime  | not null                  |
 
-* `user_id` references `users`
-* `item_id` references `products`
+* `userId` references `users`
+* `itemId` references `products`
 * belongs to `user`
 
 ## `products`
@@ -40,8 +40,8 @@
 | `price`       | float   | not null              |
 | `category`    | string    | not null              |
 | `size`    | string    | not null              |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
+| `createdAt`  | datetime  | not null              |
+| `updatedAt`  | datetime  | not null              |
 
 * index on `name`
 * index on `brand`
